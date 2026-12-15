@@ -1,29 +1,26 @@
 
-
-
 import { View, Text, Button, Alert } from 'react-native';
 
 export default function App() {
   return (
     <View>
-      <Text>EDUAPP</Text>
-      <Text>Menú principal</Text>
+      <Text>UNIDAD EDUCATIVA TÉCNICO SALESIANO</Text>
+      <Text>¡Bienvenidos a nuestra institución!</Text>
 
       <Button
-        title="Mis cursos"
-        onPress={() => Alert.alert('Cursos', 'Aquí estarán tus cursos')}
+        title="Oferta académica"
+        onPress={() => Alert.alert('Oferta académica', 'Conoce nuestras especialidades')}
       />
 
       <Button
-        title="Tareas"
-        onPress={() => Alert.alert('Tareas', 'Aquí estarán tus tareas')}
+        title="Horarios"
+        onPress={() => Alert.alert('Horarios', 'Consulta tus horarios de clases')}
       />
 
       <Button
-        title="Perfil"
-        onPress={() => Alert.alert('Perfil', 'Aquí estará tu perfil')}
+        title="Contacto"
+        onPress={() => Alert.alert('Contacto', 'Comunícate con nuestra institución')}
       />
     </View>
   );
 }
-
