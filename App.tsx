@@ -4,30 +4,35 @@ import { View, Text, Button, Alert, StyleSheet } from 'react-native';
 export default function App() {
   return (
     <View style={styles.contenedor}>
-      <Text style={styles.titulo}>EDUAPP</Text>
-      <Text style={styles.subtitulo}>Menú principal</Text>
+      <Text style={styles.titulo}>
+        UNIDAD EDUCATIVA TÉCNICO SALESIANO
+      </Text>
+
+      <Text style={styles.subtitulo}>
+        ¡Bienvenidos a nuestra institución!
+      </Text>
 
       <View style={styles.boton}>
         <Button
-          title="Mis cursos"
+          title="Oferta académica"
           color="blue"
-          onPress={() => Alert.alert('Cursos', 'Aquí estarán tus cursos')}
+          onPress={() => Alert.alert('Oferta académica', 'Conoce nuestras especialidades')}
         />
       </View>
 
       <View style={styles.boton}>
         <Button
-          title="Tareas"
+          title="Horarios"
           color="blue"
-          onPress={() => Alert.alert('Tareas', 'Aquí estarán tus tareas')}
+          onPress={() => Alert.alert('Horarios', 'Consulta tus horarios de clases')}
         />
       </View>
 
       <View style={styles.boton}>
         <Button
-          title="Perfil"
+          title="Contacto"
           color="blue"
-          onPress={() => Alert.alert('Perfil', 'Aquí estará tu perfil')}
+          onPress={() => Alert.alert('Contacto', 'Comunícate con nuestra institución')}
         />
       </View>
     </View>
@@ -44,20 +49,22 @@ const styles = StyleSheet.create({
   },
 
   titulo: {
-    fontSize: 30,
+    fontSize: 24,
     fontWeight: 'bold',
     color: 'blue',
-    marginBottom: 10,
+    textAlign: 'center',
+    marginBottom: 20,
   },
 
   subtitulo: {
-    fontSize: 20,
+    fontSize: 18,
     color: 'black',
+    textAlign: 'center',
     marginBottom: 30,
   },
 
   boton: {
-    width: '80%',
+    width: '85%',
     marginBottom: 15,
   },
 });
